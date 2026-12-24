@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:10:34.310164+00:00",
+  "updatedAt": "2026-12-24T13:57:47.178693+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,57 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 24 Dec 2026 14:54:19 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 24 Dec 2026 14:54:16 +0530"
+    },
+    {
+      "id": "feed-13",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 24 Dec 2026 12:02:03 +0530"
+    },
+    {
+      "id": "feed-14",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +240,7 @@
       "published": "Thu, 24 Dec 2026 11:18:28 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-15",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -206,7 +257,7 @@
       "published": "Thu, 24 Dec 2026 01:06:16 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-16",
       "type": "news",
       "category": "Cybersecurity",
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -223,7 +274,7 @@
       "published": "Wed, 23 Dec 2026 22:20:51 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -240,7 +291,7 @@
       "published": "Wed, 23 Dec 2026 21:39:00 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -257,7 +308,7 @@
       "published": "Wed, 23 Dec 2026 21:13:25 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
@@ -274,7 +325,7 @@
       "published": "Wed, 23 Dec 2026 20:59:06 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
@@ -291,7 +342,7 @@
       "published": "Wed, 23 Dec 2026 18:26:04 +0530"
     },
     {
-      "id": "feed-18",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
@@ -308,7 +359,7 @@
       "published": "Wed, 23 Dec 2026 17:46:48 +0530"
     },
     {
-      "id": "feed-19",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
@@ -323,57 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Wed, 23 Dec 2026 17:39:21 +0530"
-    },
-    {
-      "id": "feed-20",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 23 Dec 2026 17:13:04 +0530"
-    },
-    {
-      "id": "feed-21",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 23 Dec 2026 17:11:17 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 23 Dec 2026 15:30:46 +0530"
     },
     {
       "id": "feed-23",
