@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:59:57.715763+00:00",
+  "updatedAt": "2026-12-24T06:10:34.310164+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,23 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 24 Dec 2026 11:18:28 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +206,7 @@
       "published": "Thu, 24 Dec 2026 01:06:16 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-13",
       "type": "news",
       "category": "Cybersecurity",
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -206,7 +223,7 @@
       "published": "Wed, 23 Dec 2026 22:20:51 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-14",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -223,7 +240,7 @@
       "published": "Wed, 23 Dec 2026 21:39:00 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-15",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -240,7 +257,7 @@
       "published": "Wed, 23 Dec 2026 21:13:25 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-16",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
@@ -257,7 +274,7 @@
       "published": "Wed, 23 Dec 2026 20:59:06 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
@@ -274,7 +291,7 @@
       "published": "Wed, 23 Dec 2026 18:26:04 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
@@ -291,7 +308,7 @@
       "published": "Wed, 23 Dec 2026 17:46:48 +0530"
     },
     {
-      "id": "feed-18",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
@@ -308,7 +325,7 @@
       "published": "Wed, 23 Dec 2026 17:39:21 +0530"
     },
     {
-      "id": "feed-19",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Why Helpdesk Verification Has to Work Both Ways",
@@ -325,7 +342,7 @@
       "published": "Wed, 23 Dec 2026 17:13:04 +0530"
     },
     {
-      "id": "feed-20",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
@@ -342,7 +359,7 @@
       "published": "Wed, 23 Dec 2026 17:11:17 +0530"
     },
     {
-      "id": "feed-21",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
@@ -357,23 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Wed, 23 Dec 2026 15:30:46 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 23 Dec 2026 13:51:46 +0530"
     },
     {
       "id": "feed-23",
@@ -396,6 +396,23 @@
       "id": "feed-24",
       "type": "news",
       "category": "Agentic AI",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "OpenAI News",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "feed-25",
+      "type": "news",
+      "category": "Agentic AI",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -410,7 +427,7 @@
       "published": "Tue, 22 Dec 2026 19:00:00 GMT"
     },
     {
-      "id": "feed-25",
+      "id": "feed-26",
       "type": "news",
       "category": "Agentic AI",
       "title": "An update on OpenAI’s approach to safety cases",
@@ -427,7 +444,7 @@
       "published": "Tue, 22 Dec 2026 12:00:00 GMT"
     },
     {
-      "id": "feed-26",
+      "id": "feed-27",
       "type": "news",
       "category": "Agentic AI",
       "title": "Opening an OpenAI Office in Canada",
@@ -444,7 +461,7 @@
       "published": "Tue, 22 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "feed-27",
+      "id": "feed-28",
       "type": "news",
       "category": "Agentic AI",
       "title": "Introducing OpenAI Voyager",
@@ -461,7 +478,7 @@
       "published": "Mon, 21 Dec 2026 14:00:00 GMT"
     },
     {
-      "id": "feed-28",
+      "id": "feed-29",
       "type": "news",
       "category": "Agentic AI",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -478,7 +495,7 @@
       "published": "Mon, 21 Dec 2026 06:00:00 GMT"
     },
     {
-      "id": "feed-29",
+      "id": "feed-30",
       "type": "news",
       "category": "Agentic AI",
       "title": "The next generation of game development",
@@ -493,23 +510,6 @@
       "flags": "",
       "source": "OpenAI News",
       "published": "Mon, 21 Dec 2026 05:44:00 GMT"
-    },
-    {
-      "id": "feed-30",
-      "type": "news",
-      "category": "Agentic AI",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "OpenAI News",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
       "id": "feed-31",
@@ -532,6 +532,23 @@
       "id": "feed-32",
       "type": "news",
       "category": "Agentic AI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "OpenAI News",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "feed-33",
+      "type": "news",
+      "category": "Agentic AI",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -546,7 +563,7 @@
       "published": "Fri, 18 Dec 2026 11:30:00 GMT"
     },
     {
-      "id": "feed-33",
+      "id": "feed-34",
       "type": "news",
       "category": "Agentic AI",
       "title": "How we built Intelligent UI in ChatGPT",
@@ -555,23 +572,6 @@
       "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
       "verification": "來源已擷取；內容未經獨立交叉核證。",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "OpenAI News",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "feed-34",
-      "type": "news",
-      "category": "Agentic AI",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "rag": "Grey",
       "importance": "Medium",
       "mitre": "",
