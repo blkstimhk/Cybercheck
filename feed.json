@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:57:47.178693+00:00",
+  "updatedAt": "2026-12-24T22:58:20.048742+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,57 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 24 Dec 2026 21:32:30 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 24 Dec 2026 19:39:37 +0530"
+    },
+    {
+      "id": "feed-13",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 24 Dec 2026 19:36:20 +0530"
+    },
+    {
+      "id": "feed-14",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +240,7 @@
       "published": "Thu, 24 Dec 2026 14:54:19 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-15",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
@@ -206,7 +257,7 @@
       "published": "Thu, 24 Dec 2026 14:54:16 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-16",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -223,7 +274,7 @@
       "published": "Thu, 24 Dec 2026 12:02:03 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -240,7 +291,7 @@
       "published": "Thu, 24 Dec 2026 11:18:28 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -257,7 +308,7 @@
       "published": "Thu, 24 Dec 2026 01:06:16 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -274,7 +325,7 @@
       "published": "Wed, 23 Dec 2026 22:20:51 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -291,7 +342,7 @@
       "published": "Wed, 23 Dec 2026 21:39:00 +0530"
     },
     {
-      "id": "feed-18",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -308,7 +359,7 @@
       "published": "Wed, 23 Dec 2026 21:13:25 +0530"
     },
     {
-      "id": "feed-19",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
@@ -323,57 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Wed, 23 Dec 2026 20:59:06 +0530"
-    },
-    {
-      "id": "feed-20",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 23 Dec 2026 18:26:04 +0530"
-    },
-    {
-      "id": "feed-21",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 23 Dec 2026 17:46:48 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 23 Dec 2026 17:39:21 +0530"
     },
     {
       "id": "feed-23",
