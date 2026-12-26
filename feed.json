@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:57:21.138052+00:00",
+  "updatedAt": "2026-12-26T13:11:05.189146+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,40 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Sat, 26 Dec 2026 14:17:44 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Sat, 26 Dec 2026 12:16:11 +0530"
+    },
+    {
+      "id": "feed-13",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +223,7 @@
       "published": "Sat, 26 Dec 2026 03:40:54 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-14",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -206,7 +240,7 @@
       "published": "Fri, 25 Dec 2026 23:58:52 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-15",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -223,7 +257,7 @@
       "published": "Fri, 25 Dec 2026 22:49:21 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-16",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -240,7 +274,7 @@
       "published": "Fri, 25 Dec 2026 21:23:47 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -257,7 +291,7 @@
       "published": "Fri, 25 Dec 2026 15:31:01 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
@@ -274,7 +308,7 @@
       "published": "Fri, 25 Dec 2026 14:45:38 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -291,7 +325,7 @@
       "published": "Fri, 25 Dec 2026 12:23:34 +0530"
     },
     {
-      "id": "feed-18",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
@@ -308,7 +342,7 @@
       "published": "Fri, 25 Dec 2026 11:39:38 +0530"
     },
     {
-      "id": "feed-19",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
@@ -325,7 +359,7 @@
       "published": "Fri, 25 Dec 2026 11:16:28 +0530"
     },
     {
-      "id": "feed-20",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -340,40 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Thu, 24 Dec 2026 21:32:30 +0530"
-    },
-    {
-      "id": "feed-21",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Thu, 24 Dec 2026 19:39:37 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Thu, 24 Dec 2026 19:36:20 +0530"
     },
     {
       "id": "feed-23",
