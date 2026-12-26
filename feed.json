@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:59:00.660783+00:00",
+  "updatedAt": "2026-12-26T05:57:21.138052+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,23 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Sat, 26 Dec 2026 03:40:54 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +206,7 @@
       "published": "Fri, 25 Dec 2026 23:58:52 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-13",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -206,7 +223,7 @@
       "published": "Fri, 25 Dec 2026 22:49:21 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-14",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -223,7 +240,7 @@
       "published": "Fri, 25 Dec 2026 21:23:47 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-15",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -240,7 +257,7 @@
       "published": "Fri, 25 Dec 2026 15:31:01 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-16",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
@@ -257,7 +274,7 @@
       "published": "Fri, 25 Dec 2026 14:45:38 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -274,7 +291,7 @@
       "published": "Fri, 25 Dec 2026 12:23:34 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
@@ -291,7 +308,7 @@
       "published": "Fri, 25 Dec 2026 11:39:38 +0530"
     },
     {
-      "id": "feed-18",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
@@ -308,7 +325,7 @@
       "published": "Fri, 25 Dec 2026 11:16:28 +0530"
     },
     {
-      "id": "feed-19",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -325,7 +342,7 @@
       "published": "Thu, 24 Dec 2026 21:32:30 +0530"
     },
     {
-      "id": "feed-20",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -342,7 +359,7 @@
       "published": "Thu, 24 Dec 2026 19:39:37 +0530"
     },
     {
-      "id": "feed-21",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
@@ -357,23 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Thu, 24 Dec 2026 19:36:20 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Thu, 24 Dec 2026 14:54:19 +0530"
     },
     {
       "id": "feed-23",
