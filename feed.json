@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:42:46.929758+00:00",
+  "updatedAt": "2026-12-28T22:31:35.327609+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,91 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 22:30:39 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 21:57:40 +0530"
+    },
+    {
+      "id": "feed-13",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 21:39:24 +0530"
+    },
+    {
+      "id": "feed-14",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 21:34:50 +0530"
+    },
+    {
+      "id": "feed-15",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 21:17:05 +0530"
+    },
+    {
+      "id": "feed-16",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +274,7 @@
       "published": "Mon, 28 Dec 2026 11:16:55 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -206,7 +291,7 @@
       "published": "Mon, 28 Dec 2026 10:04:56 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
@@ -223,7 +308,7 @@
       "published": "Mon, 28 Dec 2026 09:46:20 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
@@ -240,7 +325,7 @@
       "published": "Mon, 28 Dec 2026 09:19:24 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
@@ -257,7 +342,7 @@
       "published": "Mon, 28 Dec 2026 08:34:29 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -274,7 +359,7 @@
       "published": "Sat, 26 Dec 2026 14:17:44 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
@@ -289,91 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Sat, 26 Dec 2026 12:16:11 +0530"
-    },
-    {
-      "id": "feed-18",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Sat, 26 Dec 2026 03:40:54 +0530"
-    },
-    {
-      "id": "feed-19",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Fri, 25 Dec 2026 23:58:52 +0530"
-    },
-    {
-      "id": "feed-20",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Fri, 25 Dec 2026 22:49:21 +0530"
-    },
-    {
-      "id": "feed-21",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Fri, 25 Dec 2026 21:23:47 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Fri, 25 Dec 2026 15:31:01 +0530"
     },
     {
       "id": "feed-23",
@@ -583,6 +583,23 @@
       "id": "feed-35",
       "type": "news",
       "category": "Agentic AI",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "Google AI Blog",
+      "published": "Mon, 28 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "id": "feed-36",
+      "type": "news",
+      "category": "Agentic AI",
       "title": "70 of our most helpful tips and prompts of 2026",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -597,7 +614,7 @@
       "published": "Mon, 21 Dec 2026 16:00:00 +0000"
     },
     {
-      "id": "feed-36",
+      "id": "feed-37",
       "type": "news",
       "category": "Agentic AI",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -614,7 +631,7 @@
       "published": "Fri, 18 Dec 2026 16:00:00 +0000"
     },
     {
-      "id": "feed-37",
+      "id": "feed-38",
       "type": "news",
       "category": "Agentic AI",
       "title": "Introducing EmbeddingGemma for Biomedicine",
@@ -631,7 +648,7 @@
       "published": "Thu, 17 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "feed-38",
+      "id": "feed-39",
       "type": "news",
       "category": "Agentic AI",
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
@@ -648,7 +665,7 @@
       "published": "Thu, 17 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "feed-39",
+      "id": "feed-40",
       "type": "news",
       "category": "Agentic AI",
       "title": "What artists taught us about creative tools in 2026",
@@ -665,7 +682,7 @@
       "published": "Thu, 17 Dec 2026 14:00:00 +0000"
     },
     {
-      "id": "feed-40",
+      "id": "feed-41",
       "type": "news",
       "category": "Agentic AI",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -682,7 +699,7 @@
       "published": "Wed, 16 Dec 2026 16:00:00 +0000"
     },
     {
-      "id": "feed-41",
+      "id": "feed-42",
       "type": "news",
       "category": "Agentic AI",
       "title": "A more helpful creative agent in Google Flow",
@@ -699,7 +716,7 @@
       "published": "Tue, 15 Dec 2026 18:00:00 +0000"
     },
     {
-      "id": "feed-42",
+      "id": "feed-43",
       "type": "news",
       "category": "Agentic AI",
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -716,7 +733,7 @@
       "published": "Tue, 15 Dec 2026 17:30:00 +0000"
     },
     {
-      "id": "feed-43",
+      "id": "feed-44",
       "type": "news",
       "category": "Agentic AI",
       "title": "How scientists really use AI, according to new data",
@@ -733,7 +750,7 @@
       "published": "Tue, 15 Dec 2026 15:00:00 +0000"
     },
     {
-      "id": "feed-44",
+      "id": "feed-45",
       "type": "news",
       "category": "Agentic AI",
       "title": "3 things we learned from 60 million AI interactions",
@@ -750,7 +767,7 @@
       "published": "Tue, 15 Dec 2026 14:00:00 +0000"
     },
     {
-      "id": "feed-45",
+      "id": "feed-46",
       "type": "news",
       "category": "Agentic AI",
       "title": "New updates to SynthID Detector",
@@ -759,23 +776,6 @@
       "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
       "verification": "來源已擷取；內容未經獨立交叉核證。",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "Google AI Blog",
-      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "feed-46",
-      "type": "news",
-      "category": "Agentic AI",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "rag": "Grey",
       "importance": "Medium",
       "mitre": "",
@@ -959,7 +959,7 @@
       "source": "CISA Advisories",
       "count": 0,
       "ok": false,
-      "error": "no element found: line 28551, column 190"
+      "error": "unclosed token: line 28445, column 44"
     },
     {
       "source": "CISA News",
