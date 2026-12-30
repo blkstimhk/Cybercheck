@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-30T06:34:44.708432+00:00",
+  "updatedAt": "2026-12-30T23:38:39.406381+00:00",
   "items": [
     {
       "id": "feed-1",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "summary": "請參閱原文。",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "CISA News",
+      "published": "Wed, 30 Dec 26 12:00:00 +0000"
+    },
+    {
+      "id": "feed-2",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
@@ -19,7 +36,7 @@
       "published": "Wed, 02 Dec 26 12:00:00 +0000"
     },
     {
-      "id": "feed-2",
+      "id": "feed-3",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
@@ -36,7 +53,7 @@
       "published": "Mon, 09 Nov 26 12:00:00 +0000"
     },
     {
-      "id": "feed-3",
+      "id": "feed-4",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA, FBI, HHS, USDA, and DOT Urge Critical Infrastructure To Strengthen Industrial Refrigeration and Cold Chain Monitoring Systems Cybersecurity",
@@ -53,7 +70,7 @@
       "published": "Thu, 05 Nov 26 12:00:00 +0000"
     },
     {
-      "id": "feed-4",
+      "id": "feed-5",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Kicks Off Critical Infrastructure Security and Resilience Month 2026",
@@ -70,7 +87,7 @@
       "published": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "id": "feed-5",
+      "id": "feed-6",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Unveils New Strategy to Strengthen National Cyber Defense and Critical Infrastructure Security",
@@ -87,7 +104,7 @@
       "published": "Mon, 26 Oct 26 12:00:00 +0000"
     },
     {
-      "id": "feed-6",
+      "id": "feed-7",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA, FBI and Partners Warn Organizations of SafePay Ransomware Actors Targeting Multiple Critical Infrastructure Sectors",
@@ -104,7 +121,7 @@
       "published": "Wed, 21 Oct 26 12:00:00 +0000"
     },
     {
-      "id": "feed-7",
+      "id": "feed-8",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA, FBI, NSA and International Partners Warn of China-based Cybersecurity Company Enabling Threat Actors to Target Multiple Critical Infrastructure Sectors Worldwide",
@@ -121,7 +138,7 @@
       "published": "Thu, 08 Oct 26 12:00:00 +0000"
     },
     {
-      "id": "feed-8",
+      "id": "feed-9",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Launches Cybersecurity Awareness Month: Securing the Next 250",
@@ -138,7 +155,7 @@
       "published": "Thu, 01 Oct 26 12:00:00 +0000"
     },
     {
-      "id": "feed-9",
+      "id": "feed-10",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Whitepaper Charts Path to Establishing and Maturing CVE Program Quality",
@@ -155,24 +172,75 @@
       "published": "Wed, 23 Sep 26 12:00:00 +0000"
     },
     {
-      "id": "feed-10",
+      "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
-      "title": "CISA Hosts Cyber Storm X, Nationwide Cybersecurity Exercise to Strengthen Resilience",
-      "summary": "請參閱原文。",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
       "impact": "尚未評估；請檢視原文與實際適用性。",
       "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
       "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://www.cisa.gov/news-events/news/cisa-hosts-cyber-storm-x-nationwide-cybersecurity-exercise-strengthen-resilience",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
       "rag": "Grey",
       "importance": "Medium",
       "mitre": "",
       "flags": "",
-      "source": "CISA News",
-      "published": "Fri, 18 Sep 26 12:00:00 +0000"
+      "source": "The Hacker News",
+      "published": "Wed, 30 Dec 2026 20:48:58 +0530"
     },
     {
-      "id": "feed-11",
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Wed, 30 Dec 2026 20:37:26 +0530"
+    },
+    {
+      "id": "feed-13",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Wed, 30 Dec 2026 17:12:48 +0530"
+    },
+    {
+      "id": "feed-14",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Wed, 30 Dec 2026 13:27:59 +0530"
+    },
+    {
+      "id": "feed-15",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
@@ -189,7 +257,7 @@
       "published": "Wed, 30 Dec 2026 10:48:45 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-16",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -206,7 +274,7 @@
       "published": "Wed, 30 Dec 2026 08:08:42 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -223,7 +291,7 @@
       "published": "Tue, 29 Dec 2026 21:41:48 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
@@ -240,7 +308,7 @@
       "published": "Tue, 29 Dec 2026 21:41:45 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
@@ -257,7 +325,7 @@
       "published": "Tue, 29 Dec 2026 21:37:53 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -274,7 +342,7 @@
       "published": "Tue, 29 Dec 2026 18:16:39 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
@@ -291,7 +359,7 @@
       "published": "Tue, 29 Dec 2026 18:01:15 +0530"
     },
     {
-      "id": "feed-18",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
@@ -306,74 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Tue, 29 Dec 2026 17:45:11 +0530"
-    },
-    {
-      "id": "feed-19",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 17:33:05 +0530"
-    },
-    {
-      "id": "feed-20",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 13:20:25 +0530"
-    },
-    {
-      "id": "feed-21",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 09:48:04 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 09:37:44 +0530"
     },
     {
       "id": "feed-23",
@@ -959,7 +959,7 @@
       "source": "CISA Advisories",
       "count": 0,
       "ok": false,
-      "error": "no element found: line 28414, column 85"
+      "error": "no element found: line 22739, column 250"
     },
     {
       "source": "CISA News",
