@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:27:55.927919+00:00",
+  "updatedAt": "2026-12-31T19:53:40.538560+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,91 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 20:47:26 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 17:24:01 +0530"
+    },
+    {
+      "id": "feed-13",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 14:21:31 +0530"
+    },
+    {
+      "id": "feed-14",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 14:18:35 +0530"
+    },
+    {
+      "id": "feed-15",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 14:04:19 +0530"
+    },
+    {
+      "id": "feed-16",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +274,7 @@
       "published": "Thu, 31 Dec 2026 07:47:50 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
@@ -206,7 +291,7 @@
       "published": "Thu, 31 Dec 2026 06:48:44 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -223,7 +308,7 @@
       "published": "Thu, 31 Dec 2026 06:44:13 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -240,7 +325,7 @@
       "published": "Wed, 30 Dec 2026 20:48:58 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
@@ -257,7 +342,7 @@
       "published": "Wed, 30 Dec 2026 20:37:26 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -274,7 +359,7 @@
       "published": "Wed, 30 Dec 2026 17:12:48 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
@@ -289,91 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Wed, 30 Dec 2026 13:27:59 +0530"
-    },
-    {
-      "id": "feed-18",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 30 Dec 2026 10:48:45 +0530"
-    },
-    {
-      "id": "feed-19",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 30 Dec 2026 08:08:42 +0530"
-    },
-    {
-      "id": "feed-20",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 21:41:48 +0530"
-    },
-    {
-      "id": "feed-21",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 21:41:45 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 21:37:53 +0530"
     },
     {
       "id": "feed-23",
@@ -959,7 +959,7 @@
       "source": "CISA Advisories",
       "count": 0,
       "ok": false,
-      "error": "no element found: line 22739, column 250"
+      "error": "no element found: line 22372, column 181"
     },
     {
       "source": "CISA News",
