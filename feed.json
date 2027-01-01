@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:53:40.538560+00:00",
+  "updatedAt": "2027-01-01T06:59:22.940449+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,40 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Fri, 01 Jan 2027 11:17:13 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Fri, 01 Jan 2027 07:33:26 +0530"
+    },
+    {
+      "id": "feed-13",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +223,7 @@
       "published": "Thu, 31 Dec 2026 20:47:26 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-14",
       "type": "news",
       "category": "Cybersecurity",
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -206,7 +240,7 @@
       "published": "Thu, 31 Dec 2026 17:24:01 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-15",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -223,7 +257,7 @@
       "published": "Thu, 31 Dec 2026 14:21:31 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-16",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
@@ -240,7 +274,7 @@
       "published": "Thu, 31 Dec 2026 14:18:35 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
@@ -257,7 +291,7 @@
       "published": "Thu, 31 Dec 2026 14:04:19 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -274,7 +308,7 @@
       "published": "Thu, 31 Dec 2026 07:47:50 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
@@ -291,7 +325,7 @@
       "published": "Thu, 31 Dec 2026 06:48:44 +0530"
     },
     {
-      "id": "feed-18",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -308,7 +342,7 @@
       "published": "Thu, 31 Dec 2026 06:44:13 +0530"
     },
     {
-      "id": "feed-19",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -325,7 +359,7 @@
       "published": "Wed, 30 Dec 2026 20:48:58 +0530"
     },
     {
-      "id": "feed-20",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
@@ -340,40 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Wed, 30 Dec 2026 20:37:26 +0530"
-    },
-    {
-      "id": "feed-21",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 30 Dec 2026 17:12:48 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Wed, 30 Dec 2026 13:27:59 +0530"
     },
     {
       "id": "feed-23",
@@ -959,7 +959,7 @@
       "source": "CISA Advisories",
       "count": 0,
       "ok": false,
-      "error": "no element found: line 22372, column 181"
+      "error": "unclosed token: line 22918, column 44"
     },
     {
       "source": "CISA News",
