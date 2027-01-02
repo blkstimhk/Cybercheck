@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:54:35.506909+00:00",
+  "updatedAt": "2027-01-02T06:26:11.328889+00:00",
   "items": [
     {
       "id": "feed-1",
@@ -175,6 +175,23 @@
       "id": "feed-11",
       "type": "news",
       "category": "Cybersecurity",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "impact": "尚未評估；請檢視原文與實際適用性。",
+      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
+      "verification": "來源已擷取；內容未經獨立交叉核證。",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "rag": "Grey",
+      "importance": "Medium",
+      "mitre": "",
+      "flags": "",
+      "source": "The Hacker News",
+      "published": "Sat, 02 Jan 2027 07:22:58 +0530"
+    },
+    {
+      "id": "feed-12",
+      "type": "news",
+      "category": "Cybersecurity",
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
       "impact": "尚未評估；請檢視原文與實際適用性。",
@@ -189,7 +206,7 @@
       "published": "Fri, 01 Jan 2027 17:00:00 +0530"
     },
     {
-      "id": "feed-12",
+      "id": "feed-13",
       "type": "news",
       "category": "Cybersecurity",
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
@@ -206,7 +223,7 @@
       "published": "Fri, 01 Jan 2027 16:50:28 +0530"
     },
     {
-      "id": "feed-13",
+      "id": "feed-14",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
@@ -223,7 +240,7 @@
       "published": "Fri, 01 Jan 2027 16:02:44 +0530"
     },
     {
-      "id": "feed-14",
+      "id": "feed-15",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -240,7 +257,7 @@
       "published": "Fri, 01 Jan 2027 12:32:29 +0530"
     },
     {
-      "id": "feed-15",
+      "id": "feed-16",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
@@ -257,7 +274,7 @@
       "published": "Fri, 01 Jan 2027 12:24:38 +0530"
     },
     {
-      "id": "feed-16",
+      "id": "feed-17",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -274,7 +291,7 @@
       "published": "Fri, 01 Jan 2027 11:17:13 +0530"
     },
     {
-      "id": "feed-17",
+      "id": "feed-18",
       "type": "news",
       "category": "Cybersecurity",
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
@@ -291,7 +308,7 @@
       "published": "Fri, 01 Jan 2027 07:33:26 +0530"
     },
     {
-      "id": "feed-18",
+      "id": "feed-19",
       "type": "news",
       "category": "Cybersecurity",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -308,7 +325,7 @@
       "published": "Thu, 31 Dec 2026 20:47:26 +0530"
     },
     {
-      "id": "feed-19",
+      "id": "feed-20",
       "type": "news",
       "category": "Cybersecurity",
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -325,7 +342,7 @@
       "published": "Thu, 31 Dec 2026 17:24:01 +0530"
     },
     {
-      "id": "feed-20",
+      "id": "feed-21",
       "type": "news",
       "category": "Cybersecurity",
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -342,7 +359,7 @@
       "published": "Thu, 31 Dec 2026 14:21:31 +0530"
     },
     {
-      "id": "feed-21",
+      "id": "feed-22",
       "type": "news",
       "category": "Cybersecurity",
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
@@ -357,23 +374,6 @@
       "flags": "",
       "source": "The Hacker News",
       "published": "Thu, 31 Dec 2026 14:18:35 +0530"
-    },
-    {
-      "id": "feed-22",
-      "type": "news",
-      "category": "Cybersecurity",
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
-      "impact": "尚未評估；請檢視原文與實際適用性。",
-      "action": "如與你嘅環境相關，先核實官方來源及影響範圍。",
-      "verification": "來源已擷取；內容未經獨立交叉核證。",
-      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "rag": "Grey",
-      "importance": "Medium",
-      "mitre": "",
-      "flags": "",
-      "source": "The Hacker News",
-      "published": "Thu, 31 Dec 2026 14:04:19 +0530"
     },
     {
       "id": "feed-23",
